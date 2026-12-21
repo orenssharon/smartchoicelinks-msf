@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T04:42:56.046Z",
+  "updatedAt": "2026-12-21T20:54:43.360Z",
   "hubPath": "public/characters/index.html",
   "sitemapPath": "public/sitemap.xml",
   "autoAddedCount": 0,
@@ -10,7 +10,7 @@
       "name": "Sauron",
       "slug": "should-you-recruit-sauron",
       "autoDiscovered": false,
-      "updatedAt": "2026-12-21T04:42:56.046Z",
+      "updatedAt": "2026-12-21T20:54:43.360Z",
       "htmlPath": "public/characters/should-you-recruit-sauron/index.html"
     }
   ]
